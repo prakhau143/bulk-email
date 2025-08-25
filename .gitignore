@@ -138,3 +138,30 @@ Thumbs.db
 
 # Static files collected
 staticfiles/
+
+# Django / Python settings
+PY_IGNORE_PYC=*.pyc
+PY_IGNORE_BACKUP=*~
+PY_IGNORE_PYCACHE=pycache
+PY_IGNORE_MIGRATIONS=*migrations/
+
+# System / Editor files
+IGNORE_DS_STORE=.DS_Store
+IGNORE_MAC_DS_STORE=*.DS_Store
+IGNORE_VSCODE=.vscode/
+
+# Database & Logs
+DB_SQLITE=*.sqlite3
+DB_JSON=db.json
+ERROR_LOG=debug-error.log
+NOHUP_LOG=nohup.out
+
+# Django Project Settings
+DJANGO_SETTINGS_DIR=nursing/settings/
+DJANGO_MEDIA_DIR=*media/
+DJANGO_STATIC_DIR=static/
+
+# Credentials
+GOOGLE_CREDENTIALS=home/google/credentials.json
+APP_CREDENTIALS=credentials.json
+ENV_FILE=.env

@@ -90,19 +90,6 @@
               </li>
             </ul>
           </li>
-          <li class="menu-item">
-            <a href="javascript:void(0);" class="menu-link menu-toggle">
-              <i class="menu-icon tf-icons bx bx-layout"></i>
-              <div data-i18n="Layouts">Transactions</div>
-            </a>
-            <ul class="menu-sub">
-              <li class="menu-item">
-                <a href="layouts-without-menu.html" class="menu-link">
-                  <div data-i18n="Without menu">View Transactions</div>
-                </a>
-              </li>
-            </ul>
-          </li>
         </ul>
       </aside>
 
@@ -157,7 +144,7 @@
                     </a>
                   </li>
                   <li>
-                    <a class="dropdown-item" href="{{ url('logout') }}">
+                    <a class="dropdown-item" href="{% url 'sneat_app:logout' %}">
                       <i class="bx bx-power-off me-2"></i>
                       <span class="align-middle">Log Out</span>
                     </a>
