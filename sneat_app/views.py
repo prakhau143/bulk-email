@@ -41,14 +41,11 @@ def unified_login(request):
             
             # Redirect based on user type with explicit URL
             if user.is_superuser:
-                messages.success(request, f'Welcome back, Super Admin {user.username}!')
                 print("Redirecting to superadmin dashboard")
                 return redirect('/super-admin/dashboard/')
             elif user.is_staff:
-                messages.success(request, f'Welcome back, Merchant {user.get_full_name()}!')
                 return redirect('sneat_app:merchant_dashboard')
             else:
-                messages.success(request, f'Welcome back, {user.get_full_name()}!')
                 return redirect('sneat_app:user_dashboard')
         else:
             print(f"Login form errors: {form.errors}")
@@ -57,10 +54,8 @@ def unified_login(request):
     
     return render(request, 'auth/login.html', {'form': form})
 
-
 def user_logout(request):
     logout(request)
-    messages.success(request, 'You have been logged out successfully.')
     return redirect('sneat_app:unified_login')
 
 @login_required
